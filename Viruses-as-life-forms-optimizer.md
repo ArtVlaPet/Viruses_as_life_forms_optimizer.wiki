@@ -7,7 +7,7 @@
 
 Definitely not for making some one feel simply sick.
 
-Viruses tests so called immune system of organism for possibility of change making, to create modified organism, which maybe will survive or adopt to living environment of planet better than others.
+Viruses tests or probe so called immune system of organism for possibility of change making, to create modified organism, which maybe will survive or adopt to living environment of planet better than others.
 
 ### Code
 
