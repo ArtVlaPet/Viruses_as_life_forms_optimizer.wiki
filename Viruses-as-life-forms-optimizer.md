@@ -11,5 +11,6 @@ Viruses tests or probe so called immune system of organism for possibility of ch
 
 ### Code
 
-Code is every there in living forms , Code is most important for definition of living form properties
+Code is every there in living forms , Code is most important for definition of living form properties.
+The further development of the organism and its life path is another part of the story.
 
