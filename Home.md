@@ -13,7 +13,7 @@
   Definitely not for make someone simply sick.
  
 * Code is every there in living forms.
-* Code is almost most important thig in life forms
+* Code is almost most important thing in life forms.
  
 
 ### Viruses change genetic code of living forms.
