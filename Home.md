@@ -10,7 +10,7 @@
 
 ###  What for?
  
-** Diffrently not for make some one simply sick.**
+Diffrently not for make some one simply sick.
  
 * Code is every there in living forms.
 * Code is almost most important thig in life forms
