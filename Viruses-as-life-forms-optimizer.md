@@ -1,11 +1,15 @@
-Viruses as life forms optimizer for constantly changing living environment on planets.
+### Viruses as life forms optimizer for constantly changing living environment on planets.
 
 * Viruses are avery there.
 * Viruses mutate all the time.
 
-What for ?
+### What for ?
 
 Definitely not for making some one feel simply sick.
 
 Viruses tests so called immune system of organism for possibility of change making, to create modified organism, which maybe will survive or adopt to living environment of planet better than others.
+
+### Code
+
+Code is every there in living forms , Code is most important for definition of living form properties
 
