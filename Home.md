@@ -3,14 +3,14 @@
 
 * Natural viruses are suppose to be good thing for Life forms in Cosmos. (not pleasant, but usefull, since cosmos are not care for some one comfort, only for life of big population)
 
-* Artifitial or Creaed with evil purpose by some evil doer to kill or corupt others, are bad thing.
+* Artificial or Created with evil purpose by some evil doer to kill or corrupt others, are bad thing.
  
-* Viruse are every there.
-* Viruse constantly mutate.
+* Viruses are every there.
+* Viruses constantly mutate.
 
 ###  What for?
  
-  Diffrently not for make some one simply sick.
+  Definitely not for make someone simply sick.
  
 * Code is every there in living forms.
 * Code is almost most important thig in life forms
