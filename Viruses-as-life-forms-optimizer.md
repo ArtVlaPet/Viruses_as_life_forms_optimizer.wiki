@@ -5,3 +5,5 @@ Viruses as life forms optimizer for constantly changing living environment on pl
 
 What for ?
 
+Definitely not for making some one feel simply sick.
+
